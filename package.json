@@ -1,0 +1,29 @@
+{
+  "name": "remdo",
+  "version": "1.1.0",
+  "description": "An auto TODO list generator from code comments currently for FIXME,TODO,REMEMBER",
+  "main": "src/index.js",
+  "exports": {
+    ".": {
+      "require": "./src/index.js",
+      "import": "./src/index.mjs"
+    }
+  },
+  "bin": {
+    "remdo": "src/index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "todo",
+    "task management",
+    "code comments",
+    "auto-generator",
+    "javascript",
+    "typescript",
+    "jsx"
+  ],
+  "author": "VijayendraDev",
+  "license": "MIT"
+}
