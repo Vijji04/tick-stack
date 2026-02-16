@@ -1,9 +1,9 @@
-# Remdo
+# TICK STACK
 
-An auto TODO list generator from code comments for `TODO`, `FIXME`, and `REMEMBER` comments in your code.
+An auto TODO list generator that recursively checks in the codebase directory for code comments: `TODO`, `FIXME`, and `REMEMBER` comments and makes a list of tasks for you.
 Use this library to keep a track of all the pending tasks from various code bases you are working on.
 
-**CURRENTLY SUPPORTED ONLY FOR SERVER SIDE JS**
+**CURRENTLY SUPPORTS FOR ALL JS/TS/TSX and JSX extensions**
 
 ## Table of Contents
 
@@ -18,31 +18,39 @@ Use this library to keep a track of all the pending tasks from various code base
 
 ## Installation
 
-You can install the `remdo` package via npm. Run the following command in your terminal:
+You can install the `tick-stack` package via npm. Run the following command in your terminal:
 
 ```bash
-npm install -g remdo
+npm install tick-stack --save-dev
+
 ```
 
 ## Usage
 
+Please add this line in the package.json file,
+
 ```bash
-const { scanAndGenerateReport } = require('remdo');
-scanAndGenerateReport(__filename); // Call the function to scan the current file and generate the report
+"scripts": {
+  "tick": "tick-stack"
+}
+```
+
+if you do not want to do the above you can simply run
+
+```bash
+npx tick-stack
+```
+
+To run please use this command:
+
+```bash
+npm run tick
 ```
 
 ## Features
 
-If you are working on multiple codebases at once it is difficult to keep a track of the fixmes and TODOS, using remdo you
-can directly import the library before writing code and upon running, it keeps a track of the "TODO","REMEMBER" and "FIXME" as of now
-and it saves a todo<filename>.md file in the current directory for easy reference.
-
-## API Reference
-
-```bash
-scanAndGenerateReport('path/to/your/file.js'); or simply
-scanAndGenerateReport('__filename');
-```
+If you are working on multiple codebases at once it is difficult to keep a track of the fixmes and TODOS, using tick-stack you
+can install the library and upon running, it keeps a track of the "TODO","REMEMBER" and "FIXME" it saves a file name TICK_STACK.md in the current directory for easy reference.
 
 ## Contribution
 
